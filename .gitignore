@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+.token_purveyor/
+*.db
+*.json
+.pytest_cache/
+.coverage
+htmlcov/
